@@ -1,0 +1,19 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>تحدي تخمين اللاعبين ⚽</title><link rel="stylesheet" href="/style.css"><script src="/socket.io/socket.io.js"></script></head><body>
+<div id="toast"></div>
+<section id="home" class="scr"><h1>⚽ تحدي تخمين اللاعبين</h1><p class="muted">اختر لاعباً سرياً، اسأل، واكتشف لاعب خصمك قبل أن يكتشف لاعبك!</p>
+<input id="name" placeholder="اسمك" maxlength="14">
+<div class="seg"><button id="pAll" class="on">🌍 الجميع (مع افتراضيين)</button><button id="pReal">⭐ مشاهير حقيقيون</button></div>
+<div class="grid"><button class="card" id="bBot">🤖<b>ضد البوت</b><small>تدرّب فوراً</small></button><button class="card" id="bMm">⚡<b>بحث سريع</b><small>خصم عشوائي</small></button>
+<button class="card" id="bRoom">👥<b>مع صديق</b><small>أنشئ غرفة بكود</small></button><button class="card" id="bCup">🏆<b>بطولة كأس</b><small>2-8 لاعبين</small></button></div>
+<div class="row"><input id="cRoom" placeholder="كود غرفة صديق"><button id="jRoom">دخول</button></div>
+<div class="row"><input id="cCup" placeholder="كود بطولة"><button id="jCup">دخول</button></div></section>
+<section id="wait" class="scr" hidden><h2 id="wTitle"></h2><div id="wCode" class="code"></div><div class="row"><button id="wCopy">📋 نسخ رابط الدعوة</button><button id="wShare">📤 مشاركة</button></div><div class="spin">⏳</div><button id="wCancel" class="ghost">إلغاء</button></section>
+<section id="pick" class="scr" hidden><h2>اختر لاعبك السري 🤫</h2><p class="muted" id="pickInfo"></p><div id="pickSearch"></div><div class="row"><button id="pickRand">🎲 اختيار عشوائي</button><button id="pickOk" disabled>تأكيد الاختيار</button></div></section>
+<section id="match" class="scr" hidden><div id="bar"></div><div id="log"></div>
+<div id="ctl"><div class="row"><select id="qc"><option value="nat">الجنسية</option><option value="pos">المركز</option><option value="club">النادي</option><option value="era">الحقبة</option><option value="tro">البطولة</option></select><select id="qv"></select><button id="qAsk">اسأل ❓</button></div>
+<div class="row"><input id="say" placeholder="اكتب سؤالاً (ينتهي بـ ؟) أو رسالة..."><button id="sayB">إرسال</button><button id="gBtn" class="warn">🎯 تخمين</button></div>
+<div id="gPanel" hidden><div id="gSearch"></div></div></div>
+<div id="res" hidden><div class="box"><h2 id="rT"></h2><p id="rP"></p><button id="rOk">متابعة</button></div></div></section>
+<section id="cup" class="scr" hidden><h2>🏆 بطولة الكأس</h2><div id="cInfo"></div><div id="cBr"></div><div class="row"><button id="cStart" hidden>▶ ابدأ البطولة</button><button id="cCopy">📋 رابط الدعوة</button><button id="cHome" class="ghost">الرئيسية</button></div></section>
+<script src="/app.js"></script></body></html>
